@@ -404,8 +404,7 @@ class TelegramNotifier:
 💎 <b>Net Profit:</b> {analysis.profit_ton:.2f} TON (${profit_usd:.2f})
 📈 <b>ROI:</b> {analysis.profit_percent:.1f}%
 🔥 <b>Strategy:</b> {analysis.strategy}
-⭐ <b>Confidence:</b> {analysis.confidence:.0%}{sales_info}
-
+⭐ <b>Confidence:</b> {analysis.confidence:.0f}%{sales_info}
 <b>ID:</b> <code>{gift.id}</code>"""
 
     def _create_opportunity_keyboard(self, gift: Gift) -> InlineKeyboardMarkup:
