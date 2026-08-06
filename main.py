@@ -345,8 +345,8 @@ class NFTGiftBot:
                 f"  Target:     {analysis.target_price:.2f} TON\n"
                 f"  Profit:     {analysis.profit_percent:.1f}% ({analysis.profit_ton:.2f} TON)\n"
                 f"  Strategy:   {analysis.strategy}\n"
-                f"  Confidence: {analysis.confidence:.0%}\n"
-                f"  Risk:       {analysis.risk_score:.0%}\n"
+                f"  Confidence: {analysis.confidence:.0f}%\n"
+                f"  Risk:       {analysis.risk_score:.0f}%\n"
                 f"  Reasoning:  {analysis.reasoning}\n"
                 f"{'='*60}"
             )
