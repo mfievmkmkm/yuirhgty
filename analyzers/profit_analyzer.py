@@ -684,14 +684,20 @@ class ProfitAnalyzer:
                     return None
 
             # Calculate smart target
-            # Calculate smart target from sales history
-            smart_target = calculate_smart_target_price(
-                sales_history,
-                is_premium,
-                is_monochrome,
-                backdrop
-            )
+            smart_target = None
 
+            if sales_history:
+                smart_target = calculate_smart_target_price(
+                    sales_history,
+                    is_premium,
+                    is_monochrome,
+                    backdrop
+                )
+            else:
+                logger.warning(
+                f"⚠️ No sales history for {gift.name}, using market prices only"
+                )         
+   
             # Determine final target price
             final_target = None
 
