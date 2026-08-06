@@ -506,8 +506,8 @@ class ProfitAnalyzer:
                         gift_id=gift.id,
                         profit_percent=(number_multiplier - 1) * 100,
                         profit_ton=gift.price * (number_multiplier - 1),
-                        risk_score=0.1,
-                        confidence=0.95,
+                        risk_score=10.0,
+                        confidence=95.0,
                         strategy="🔢 SPECIAL NUMBER ALERT",
                         reasoning=f"{number_description} - Ultra rare with {number_multiplier}x premium",
                         target_price=gift.price * number_multiplier
